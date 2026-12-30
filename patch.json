@@ -1,16 +1,16 @@
 {
- "revision": 15,
+ "revision": 16,
  "minEngine": 1,
  "files": [
   {
    "path": "index.html",
-   "bytes": 47266,
-   "sha256": "929b76c622264a8ff3926b670d378c3552ed21341476cff5f06fd7668ef71b0c"
+   "bytes": 46495,
+   "sha256": "c502f3c379623b5bd0516a5aea02a7e5e6c803dfe4b302d273be792095f9a914"
   },
   {
    "path": "game.js",
-   "bytes": 405239,
-   "sha256": "f60fbbb089c9eb79fff5cda9ec76f034e46b47a9f4b80539ece4d95ed2738fc4"
+   "bytes": 404406,
+   "sha256": "b56216cfa4741f19697375ece26e7c4d93c061796d25b5cc2f550bec978f4201"
   },
   {
    "path": "three.min.js",
@@ -71,6 +71,81 @@
    "path": "fonts/kanit-thai-800-normal.woff2",
    "bytes": 13096,
    "sha256": "63caff1de88337b116df2bd9f7bddbf3d7493a655a46a8360b614ceb2600b51b"
+  },
+  {
+   "path": "img/book.webp",
+   "bytes": 41786,
+   "sha256": "1e620982936a8a33c4cdf0da75a251061e207b7d1a8b6d33c450ae17a1fb802d"
+  },
+  {
+   "path": "img/cont.webp",
+   "bytes": 24680,
+   "sha256": "0d792144c7cefe1a7ed255f3ac5389dfc843bf2deffae0f61d630f74e1ae1867"
+  },
+  {
+   "path": "img/garage.webp",
+   "bytes": 20576,
+   "sha256": "9887b1a430032acd48a448c7827fe6f6c22a19c177c3322ff54b59f0a12dfff3"
+  },
+  {
+   "path": "img/job.webp",
+   "bytes": 21540,
+   "sha256": "ff1c1f2cb148c577fde50a3b7a28be336736ef6b5b2b989e52dfdcede9a377df"
+  },
+  {
+   "path": "img/p-box.webp",
+   "bytes": 9204,
+   "sha256": "7e75d8beb68ec8f26da6bb19411d773d641a81bcc9570c9cb4b27b1a93289057"
+  },
+  {
+   "path": "img/p-chip.webp",
+   "bytes": 20462,
+   "sha256": "7894bb6e3f6257dc5550714c13ceae96e592a02a1614159008a491e2749abd6a"
+  },
+  {
+   "path": "img/p-duck.webp",
+   "bytes": 10450,
+   "sha256": "edd77b0cbfaaed49abca9771535a005ad4dde14db728ad1e0bd1f0198e500616"
+  },
+  {
+   "path": "img/p-neon.webp",
+   "bytes": 9926,
+   "sha256": "4e502bdb6d4f00a6c71a01a172374e9099981e98530d152b90bb0d84b50ecc6d"
+  },
+  {
+   "path": "img/p-pipe.webp",
+   "bytes": 5934,
+   "sha256": "7be6973b00a437b1e27d095a7ebf79109fa037c8d8c5ce93326b745ed8238797"
+  },
+  {
+   "path": "img/p-sticker.webp",
+   "bytes": 6298,
+   "sha256": "7b45a9ff2318706cdb854025bf4b96d4fc7059ef206e79ea12baf967236273ba"
+  },
+  {
+   "path": "img/p-tyre.webp",
+   "bytes": 13878,
+   "sha256": "d36d068627cd29e689370a7bd42d7efb084240046d2ba8317446ff435a962e9a"
+  },
+  {
+   "path": "img/p-wing.webp",
+   "bytes": 10278,
+   "sha256": "228f7030f8221a92e626eb5c47aeff71fc8264d6587ac2dc8dd906fac854741f"
+  },
+  {
+   "path": "img/route.webp",
+   "bytes": 61814,
+   "sha256": "4d0a9a5019b72b1090bfef14eb7bf7b73fc28cecb16d4fddfba6dbe6817b6bcb"
+  },
+  {
+   "path": "img/scenic.webp",
+   "bytes": 56192,
+   "sha256": "5d8c4e045bd88b73b55805ea66c5e52f7f401a8b672b66512716aec2045fea6c"
+  },
+  {
+   "path": "img/show.webp",
+   "bytes": 20944,
+   "sha256": "1ab4264aeec1093e71af77b8c3067701bc80eb2f0bf875829378b02c89e5c5bb"
   }
  ]
 }
