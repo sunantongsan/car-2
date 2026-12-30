@@ -1,0 +1,76 @@
+{
+ "revision": 15,
+ "minEngine": 1,
+ "files": [
+  {
+   "path": "index.html",
+   "bytes": 47266,
+   "sha256": "929b76c622264a8ff3926b670d378c3552ed21341476cff5f06fd7668ef71b0c"
+  },
+  {
+   "path": "game.js",
+   "bytes": 405239,
+   "sha256": "f60fbbb089c9eb79fff5cda9ec76f034e46b47a9f4b80539ece4d95ed2738fc4"
+  },
+  {
+   "path": "three.min.js",
+   "bytes": 669884,
+   "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+  },
+  {
+   "path": "net.js",
+   "bytes": 1164578,
+   "sha256": "665220404ee70ef7c2b4056ca1df21a1aff7f202c83b0912b0718b4096741af1"
+  },
+  {
+   "path": "fonts/kanit-latin-400-normal.woff2",
+   "bytes": 21320,
+   "sha256": "20da4e3d1e9d1bab1032a1fbebbcca236724439599c4931297d16dc10014c5ec"
+  },
+  {
+   "path": "fonts/kanit-latin-600-italic.woff2",
+   "bytes": 21868,
+   "sha256": "ba9bce824544b1537c256ad3872e5d19222aaac899f963cd990c63a148755168"
+  },
+  {
+   "path": "fonts/kanit-latin-600-normal.woff2",
+   "bytes": 21396,
+   "sha256": "8eb1d30b694f1f47e9f16b92ddb593d62601aca6dcb1909c0c63f533aacd18aa"
+  },
+  {
+   "path": "fonts/kanit-latin-800-italic.woff2",
+   "bytes": 22868,
+   "sha256": "c3b08e36ede18b4d1fefa0b73182ed71693398d1c5a57235957f5b71187086b6"
+  },
+  {
+   "path": "fonts/kanit-latin-800-normal.woff2",
+   "bytes": 21544,
+   "sha256": "2ed2b3881aeb76baa948e709e999ef17db674804ae1e5015b29abdf9b972bd9f"
+  },
+  {
+   "path": "fonts/kanit-thai-400-normal.woff2",
+   "bytes": 12596,
+   "sha256": "58467dc8d8b1ebfa0f85b208ed735499b74c3e6edb52b0dda8e9fdee1e68e529"
+  },
+  {
+   "path": "fonts/kanit-thai-600-italic.woff2",
+   "bytes": 13332,
+   "sha256": "84859696a188093d49d91588eb99a8bb8e0ef7ab8388a5ba369e139e530ab108"
+  },
+  {
+   "path": "fonts/kanit-thai-600-normal.woff2",
+   "bytes": 12948,
+   "sha256": "41d8e6c0db96b773c2e0ea34d1ab032ae0e95f7e6e2d38203b2072f04dd7e625"
+  },
+  {
+   "path": "fonts/kanit-thai-800-italic.woff2",
+   "bytes": 15048,
+   "sha256": "b4ace2bb2d2b4d1b54ed19490e804c6693506e95465387ac6cb18197dae96934"
+  },
+  {
+   "path": "fonts/kanit-thai-800-normal.woff2",
+   "bytes": 13096,
+   "sha256": "63caff1de88337b116df2bd9f7bddbf3d7493a655a46a8360b614ceb2600b51b"
+  }
+ ]
+}
