@@ -1,11 +1,11 @@
 {
- "revision": 23,
+ "revision": 24,
  "minEngine": 1,
  "files": [
   {
    "path": "index.html",
-   "bytes": 61275,
-   "sha256": "513ae387cd31583af2f090b05e6a6ac27216ad780fd3f6d93fd3de9ae7bc496b"
+   "bytes": 61395,
+   "sha256": "75990690ac4b07e6ae9eacbc3d4fb8296b237aa5262a2895822b3f7d4649fbea"
   },
   {
    "path": "game.js",
