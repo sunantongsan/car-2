@@ -1,16 +1,16 @@
 {
- "revision": 27,
+ "revision": 29,
  "minEngine": 1,
  "files": [
   {
    "path": "index.html",
-   "bytes": 61967,
-   "sha256": "dc4d9578c2c56dd1bc4b93da0acb45e49d955c44e4a956ea2153f32e146ec5fe"
+   "bytes": 62762,
+   "sha256": "3a8a64272bfb7b453b8ac6bf8e1e5e8a20a6363c66345ba48c184424665ec680"
   },
   {
    "path": "game.js",
-   "bytes": 506857,
-   "sha256": "a54b3132ff668c29b67405c7ddbbca94f6e533a3219f8072d399a3df2c0c1e92"
+   "bytes": 517205,
+   "sha256": "e3c41ffab2e7fd258ab37dd89271e0e98399ab8597c1cbd282ebff706b7a367c"
   },
   {
    "path": "three.min.js",
@@ -71,6 +71,11 @@
    "path": "fonts/kanit-thai-800-normal.woff2",
    "bytes": 13096,
    "sha256": "63caff1de88337b116df2bd9f7bddbf3d7493a655a46a8360b614ceb2600b51b"
+  },
+  {
+   "path": "img/c-retro.webp",
+   "bytes": 22626,
+   "sha256": "a08ba3371a3e7fd19632dc6d023c760ba445587bf9eade02cde4264c1741e5c8"
   },
   {
    "path": "img/i-battery.webp",
