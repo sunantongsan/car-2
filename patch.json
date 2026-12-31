@@ -1,16 +1,16 @@
 {
- "revision": 30,
+ "revision": 31,
  "minEngine": 1,
  "files": [
   {
    "path": "index.html",
-   "bytes": 64713,
-   "sha256": "c5b5d02aaf18eb57cf128f67589276563a0a87ef1e901a3657e71f82abfa1013"
+   "bytes": 64735,
+   "sha256": "6a5592f2f17f44601366f41a9a1c06cbe9a6f03c01a9f327ab83d3340c7a9dea"
   },
   {
    "path": "game.js",
-   "bytes": 521843,
-   "sha256": "668710d703071ab22ae248a8de2eef7c03f0407422b3d50d60b385c4684c944c"
+   "bytes": 521639,
+   "sha256": "4fa12f3b9714224490d46811b1e4a83db147ae7a2b18c5ec9456bca597ce3810"
   },
   {
    "path": "three.min.js",
