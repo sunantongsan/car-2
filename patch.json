@@ -1,16 +1,16 @@
 {
- "revision": 39,
+ "revision": 40,
  "minEngine": 1,
  "files": [
   {
    "path": "index.html",
-   "bytes": 73680,
-   "sha256": "30bc2f5425630923464b945370450779f0fc9491685e0f36157c8149a17c5ab5"
+   "bytes": 74766,
+   "sha256": "e70934bfd3db5508c8cc19c1d14510a6582c12f36b0d2c22816b8f7b80a3fdac"
   },
   {
    "path": "game.js",
-   "bytes": 585466,
-   "sha256": "a64a491994d7007f434c1d1c6e74c399502902c2d30a4775a779beb6e64a0b7b"
+   "bytes": 604756,
+   "sha256": "3f47f35c9bcb674dd3a7293a2645d2b0c0a34de54d8cbfc2cc1b1a96d0f090a5"
   },
   {
    "path": "three.min.js",
@@ -74,8 +74,8 @@
   },
   {
    "path": "img/c-retro.webp",
-   "bytes": 22626,
-   "sha256": "a08ba3371a3e7fd19632dc6d023c760ba445587bf9eade02cde4264c1741e5c8"
+   "bytes": 19832,
+   "sha256": "5c570fbf6a60118bdf1147fab467b12940005330344ee65496f4a69395cf1dd6"
   },
   {
    "path": "img/g-1.webp",
@@ -261,6 +261,21 @@
    "path": "img/m-show.webp",
    "bytes": 23378,
    "sha256": "d98f97a2be06b9c9f499df96ef2af880aa0cd0e059809b3ad2a01c08968da863"
+  },
+  {
+   "path": "img/ny-1.webp",
+   "bytes": 21062,
+   "sha256": "6c57f71d84ff822897eb518d9c7c091aafcf0bb8455a90de911c194248dd6323"
+  },
+  {
+   "path": "img/ny-2.webp",
+   "bytes": 21302,
+   "sha256": "ad41332d56115cd2a88f069669b24355676ef0048486d1d15ae11563c6d20a8f"
+  },
+  {
+   "path": "img/ny-3.webp",
+   "bytes": 18812,
+   "sha256": "c948aa89b0250d200329e8f4307bf313184b9a48f0bc918326807242c3c504b3"
   },
   {
    "path": "img/v-0.webp",
@@ -646,6 +661,71 @@
    "path": "img/v-9.webp",
    "bytes": 8178,
    "sha256": "e219bb4d3edc7239be0af194a60a260c044549608f809264a33fa7938aef20ea"
+  },
+  {
+   "path": "car/city.js",
+   "bytes": 427670,
+   "sha256": "38d00fcc7f0d74e45d682ae3e878d5ad386cebfa1f22e7b4f1f198b6d805dde6"
+  },
+  {
+   "path": "car/coupe.js",
+   "bytes": 417706,
+   "sha256": "bd960a3a234eec61aa97da76e2e209c3e271e48b69f4dac0d36c6f74f1fd74ec"
+  },
+  {
+   "path": "car/grand.js",
+   "bytes": 433500,
+   "sha256": "91512b764f146034ea8884b7671c59c60b3cba389fe2e2c40cd553313fbdc538"
+  },
+  {
+   "path": "car/hilift.js",
+   "bytes": 406645,
+   "sha256": "4f24c40529f87169b0f5493326a1dba96826f79c77188849acd8d35cf3e7b243"
+  },
+  {
+   "path": "car/hyper.js",
+   "bytes": 426372,
+   "sha256": "151fdfa326215ac469742bf646af28fcc2cf2e705169a14f944c2834a1ddf21a"
+  },
+  {
+   "path": "car/muscle.js",
+   "bytes": 422147,
+   "sha256": "e32591dff43a5ca7af80317c223a3ee61466b3fedb0fdca51486e4856b53db0e"
+  },
+  {
+   "path": "car/noir.js",
+   "bytes": 271971,
+   "sha256": "a100f5fd561dd10de356afc5126d09913559c132365591f7e00f877b93652d85"
+  },
+  {
+   "path": "car/open.js",
+   "bytes": 448846,
+   "sha256": "2f4106c91ae160e80f85b38c6ca5814f4eae289964a7e9c91e6905e465b37c91"
+  },
+  {
+   "path": "car/pick.js",
+   "bytes": 407132,
+   "sha256": "8f3a108014bba7dc3f15dfa766c4eb1a6b21552270230b6e697ef7d7a1dcadca"
+  },
+  {
+   "path": "car/retro.js",
+   "bytes": 436149,
+   "sha256": "3ee822584d165d748371f3920372599803888920049e230972f6a3165d16a84d"
+  },
+  {
+   "path": "car/royal.js",
+   "bytes": 474508,
+   "sha256": "61ca912bb143f45623cdaab2c4453860d2d1872adca83f5ce008e0007f1958a6"
+  },
+  {
+   "path": "car/spider.js",
+   "bytes": 434184,
+   "sha256": "9a48e1df4e930588986aee09c0bac162ff6eab12203c0c8bdb0eb1a93054363f"
+  },
+  {
+   "path": "car/suv.js",
+   "bytes": 455008,
+   "sha256": "634e85ba4aba0c1989bd8ce8f8a6e68bae5ce2cac9edb5721d0ba7a764481839"
   }
  ]
 }
