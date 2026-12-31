@@ -1,5 +1,5 @@
 {
- "revision": 31,
+ "revision": 32,
  "minEngine": 1,
  "files": [
   {
@@ -9,8 +9,8 @@
   },
   {
    "path": "game.js",
-   "bytes": 521639,
-   "sha256": "4fa12f3b9714224490d46811b1e4a83db147ae7a2b18c5ec9456bca597ce3810"
+   "bytes": 535563,
+   "sha256": "bf75b521749ca72cb40581383a24cade79770aecb5d2c06434644c4eee9227b9"
   },
   {
    "path": "three.min.js",
