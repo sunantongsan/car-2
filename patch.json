@@ -1,16 +1,16 @@
 {
- "revision": 49,
+ "revision": 50,
  "minEngine": 1,
  "files": [
   {
    "path": "index.html",
-   "bytes": 82849,
-   "sha256": "a50dcd7822b321ac3054f51d8b6db07eae622334ef01e3908d7d82cdb09f1339"
+   "bytes": 89620,
+   "sha256": "0cc904eccb576da39a42cd59bcede08b77f8e9d3516b8ec5671f00a6819f6cdf"
   },
   {
    "path": "game.js",
-   "bytes": 884315,
-   "sha256": "5579326bec0e518922d39033e0dd2e1069f90293cc2470aefe8fc29eb4693894"
+   "bytes": 970208,
+   "sha256": "0f21a11b5c913348884b7d70aa9dc2763e4d1d24739cc6cab547e704ca0c1096"
   },
   {
    "path": "three.min.js",
@@ -233,6 +233,11 @@
    "sha256": "2ec3c75edaea2838ab150f9a19c884490800b8f5a2475f2a55cf92ea27144ca9"
   },
   {
+   "path": "img/m-city.webp",
+   "bytes": 4590,
+   "sha256": "2e23d12608c54e29d05b3175e45369afee16579911b3ffc5466fd459038c618a"
+  },
+  {
    "path": "img/m-cont.webp",
    "bytes": 14854,
    "sha256": "53a58edd538ae966a5351d0a851ac47fdb46a95487a3e38640856c1cc206e0e6"
@@ -246,6 +251,11 @@
    "path": "img/m-job.webp",
    "bytes": 19578,
    "sha256": "6d6fcf0b84560cb24d577b079031d2acdb3640cc3958db321f1af0b63bf71319"
+  },
+  {
+   "path": "img/m-race.webp",
+   "bytes": 7224,
+   "sha256": "f34bf913c3c1e7790127d3bbbf24e93f3c4fae90a750dc8ceab7f6fd77ac13d0"
   },
   {
    "path": "img/m-route.webp",
@@ -726,6 +736,11 @@
    "path": "car/suv.js",
    "bytes": 455008,
    "sha256": "634e85ba4aba0c1989bd8ce8f8a6e68bae5ce2cac9edb5721d0ba7a764481839"
+  },
+  {
+   "path": "city/bkk.js",
+   "bytes": 876343,
+   "sha256": "7d78a680cc510ce4e90b9f822c64cb32a57a6a814cb34257848fda3fe3b3c95e"
   }
  ]
 }
