@@ -1,16 +1,16 @@
 {
- "revision": 50,
+ "revision": 51,
  "minEngine": 1,
  "files": [
   {
    "path": "index.html",
-   "bytes": 89620,
-   "sha256": "0cc904eccb576da39a42cd59bcede08b77f8e9d3516b8ec5671f00a6819f6cdf"
+   "bytes": 92232,
+   "sha256": "c7d94f7aa9ea0416fc4b110ec4036e2a17f7fb5fba0f4f7efc33f05b61d5b19f"
   },
   {
    "path": "game.js",
-   "bytes": 970208,
-   "sha256": "0f21a11b5c913348884b7d70aa9dc2763e4d1d24739cc6cab547e704ca0c1096"
+   "bytes": 985012,
+   "sha256": "ff96e0a4992309025f28ff0889100ebeb5d3ee32735b9c1a1eb5fb737dc2ba8b"
   },
   {
    "path": "three.min.js",
@@ -741,6 +741,11 @@
    "path": "city/bkk.js",
    "bytes": 876343,
    "sha256": "7d78a680cc510ce4e90b9f822c64cb32a57a6a814cb34257848fda3fe3b3c95e"
+  },
+  {
+   "path": "city/poi.js",
+   "bytes": 127739,
+   "sha256": "36d1e0f3f75a531b63913f440ae45bc10b7d9b59744fb628cd4caf51c379dedf"
   }
  ]
 }
