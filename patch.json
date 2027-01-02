@@ -1,16 +1,16 @@
 {
- "revision": 62,
+ "revision": 63,
  "minEngine": 14,
  "files": [
   {
    "path": "index.html",
-   "bytes": 108218,
-   "sha256": "fb218905a94aecda44c00ea9ce007d309ae755654e03a8c1a5f392a642e84ebb"
+   "bytes": 109429,
+   "sha256": "bd5d3132172fc186d4393ccce9682411807241204ccb28c1816dd6ce76be485d"
   },
   {
    "path": "game.js",
-   "bytes": 1113749,
-   "sha256": "df6203d2d9bddd9db25becd109913f25f8a23cccc96784cab7b6a7b3c36e5154"
+   "bytes": 1130778,
+   "sha256": "73d140a508185a6f95bc06929904cd69b08cfab928543767584f71e41eac4b5a"
   },
   {
    "path": "three.min.js",
@@ -271,6 +271,36 @@
    "path": "img/m-show.webp",
    "bytes": 23378,
    "sha256": "d98f97a2be06b9c9f499df96ef2af880aa0cd0e059809b3ad2a01c08968da863"
+  },
+  {
+   "path": "img/photo-hariphunchai.jpg",
+   "bytes": 342383,
+   "sha256": "3ac1399a314057c5c672b2496621dc490025868955046e3fa6016476025ae292"
+  },
+  {
+   "path": "img/photo-phu-chi-fa.jpg",
+   "bytes": 108056,
+   "sha256": "155135bd1631aa3bd75290996b5583bd8b1ed1a4ea8280f35f1d9a532ffd3f1a"
+  },
+  {
+   "path": "img/photo-prasat-sikhoraphum.jpg",
+   "bytes": 229453,
+   "sha256": "9220eba5b5abca38945febd12111c1e6d77499dbae30ec27d429b95581ba65b8"
+  },
+  {
+   "path": "img/photo-prasat-ta-muen.jpg",
+   "bytes": 593418,
+   "sha256": "29496f0899846c27e16b8025922d26e33a0277badd68d6a249168cb1dc300e25"
+  },
+  {
+   "path": "img/photo-wat-arun.jpg",
+   "bytes": 176621,
+   "sha256": "f50d09b329049e0a14c53cfedc1a97d8ebdb460a07aa46945acf2e9fb9612892"
+  },
+  {
+   "path": "img/photo-wat-rong-khun.jpg",
+   "bytes": 373698,
+   "sha256": "6c4a2247947e6efb21618871e52c3147c4d53ccc98aadb5421df3ab63147fcc5"
   },
   {
    "path": "img/v-0.webp",
