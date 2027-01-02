@@ -1,16 +1,16 @@
 {
- "revision": 63,
+ "revision": 64,
  "minEngine": 14,
  "files": [
   {
    "path": "index.html",
-   "bytes": 109429,
-   "sha256": "bd5d3132172fc186d4393ccce9682411807241204ccb28c1816dd6ce76be485d"
+   "bytes": 109118,
+   "sha256": "f5299af9433db57dcbcf55b058ab4fb0e05564aa6ea13f0e8fbb06deabe75c6b"
   },
   {
    "path": "game.js",
-   "bytes": 1130778,
-   "sha256": "73d140a508185a6f95bc06929904cd69b08cfab928543767584f71e41eac4b5a"
+   "bytes": 1130288,
+   "sha256": "d403a5952971d6975286c3949b708741a479405da94ebbe90bd963438ef7440e"
   },
   {
    "path": "three.min.js",
@@ -271,6 +271,16 @@
    "path": "img/m-show.webp",
    "bytes": 23378,
    "sha256": "d98f97a2be06b9c9f499df96ef2af880aa0cd0e059809b3ad2a01c08968da863"
+  },
+  {
+   "path": "img/photo-avatar-jacket.webp",
+   "bytes": 144526,
+   "sha256": "4940958532ec3138a33610d457210f74bd728697b7dbf44b9b1394a773b6cd4a"
+  },
+  {
+   "path": "img/photo-avatar-sheet.webp",
+   "bytes": 141044,
+   "sha256": "9b3ee4864ec51c39bc8009e4ca6cf912e237c1287437c7cd22b9a1670e400999"
   },
   {
    "path": "img/photo-hariphunchai.jpg",
